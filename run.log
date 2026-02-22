@@ -1,0 +1,5 @@
+2026-02-23 04:40:42,316 - INFO - Starting job
+2026-02-23 04:40:42,317 - INFO - Config loaded: version=v1 window=5 seed=42
+2026-02-23 04:40:42,338 - INFO - Loaded 20108 rows from data.csv
+2026-02-23 04:40:42,346 - INFO - Processed 20108 rows, signal_rate=0.5457
+2026-02-23 04:40:42,347 - INFO - Job finished in 30ms
