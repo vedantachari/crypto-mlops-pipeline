@@ -13,7 +13,7 @@ The script reads price data from a CSV file, applies a rolling mean strategy, ge
 ├── data.csv \
 ├── requirements.txt \
 ├── Dockerfile \
-└── README.md \
+└── README.md
 
 ---
 
@@ -70,7 +70,9 @@ This will create `metrics.json` and `run.log` in the current folder.
 ## Output
 
 On success, `metrics.json` looks like:
-`{
+
+```bash
+{
 "version": "v1",
 "rows_processed": 10000,
 "metric": "signal_rate",
@@ -78,11 +80,15 @@ On success, `metrics.json` looks like:
 "latency_ms": 120,
 "seed": 42,
 "status": "success"
-}`
+}
+```
 
 If any error occurs, the same file will contain:
-`{
+
+```bash
+{
 "version": "v1",
 "status": "error",
 "error_message": "..."
-}`
+}
+```
