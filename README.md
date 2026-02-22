@@ -36,8 +36,8 @@ Then run:
 
 After running, you should see:
 
-- `metrics.json` → final output metrics
-- `run.log` → execution logs
+- `metrics.json` - final output metrics
+- `run.log` - execution logs
 - Metrics JSON printed to terminal
 
 ---
