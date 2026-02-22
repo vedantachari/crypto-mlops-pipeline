@@ -8,12 +8,12 @@ The script reads price data from a CSV file, applies a rolling mean strategy, ge
 
 ## Project Structure
 
-├── run.py
-├── config.yaml
-├── data.csv
-├── requirements.txt
-├── Dockerfile
-└── README.md
+├── run.py \
+├── config.yaml \
+├── data.csv \
+├── requirements.txt \
+├── Dockerfile \
+└── README.md \
 
 ---
 
